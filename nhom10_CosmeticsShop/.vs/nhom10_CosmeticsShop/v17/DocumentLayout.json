@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|d:\\nhom_10_websitecungcapmypham\\nhom10_cosmeticsshop\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|d:\\nhom_10_websitecungcapmypham\\nhom10_cosmeticsshop\\js\\cart\\addtocart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|solutionrelative:js\\cart\\addtocart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|d:\\nhom_10_websitecungcapmypham\\nhom10_cosmeticsshop\\js\\checkout.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2A282D2-C02A-4653-AAFA-AA5FA7EE0522}|nhom10_CosmeticsShop.csproj|solutionrelative:js\\checkout.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAWwFIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-03T15:19:53.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddToCart.js",
+              "DocumentMoniker": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\JS\\Cart\\AddToCart.js",
+              "RelativeDocumentMoniker": "JS\\Cart\\AddToCart.js",
+              "ToolTip": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\JS\\Cart\\AddToCart.js",
+              "RelativeToolTip": "JS\\Cart\\AddToCart.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAApwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-03T15:17:40.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Checkout.js",
+              "DocumentMoniker": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\JS\\Checkout.js",
+              "RelativeDocumentMoniker": "JS\\Checkout.js",
+              "ToolTip": "D:\\nhom_10_WebsiteCungcapmypham\\nhom10_CosmeticsShop\\JS\\Checkout.js",
+              "RelativeToolTip": "JS\\Checkout.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-03T15:17:20.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
